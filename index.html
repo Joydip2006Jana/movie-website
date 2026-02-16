@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MovieHub</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="navbar">
+  <h2 class="logo">🎬 MovieHub</h2>
+  <input type="text" id="search" placeholder="Search movie & press Enter">
+</header>
+
+<main>
+  <div class="movies" id="movies"></div>
+
+  <h2 class="sectionTitle">❤️ Watchlist</h2>
+  <div class="movies" id="watchlist"></div>
+</main>
+
+<footer class="footer">
+  <p>© 2026 MovieHub • Built by You 😎</p>
+</footer>
+
+<!-- POPUP -->
+<div id="popup" class="popup">
+  <div class="popup-content">
+    <span id="closeBtn">&times;</span>
+    <div id="popupDetails"></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
